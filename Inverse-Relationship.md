@@ -7,6 +7,7 @@ https://realm.io/docs/objc/latest/#xcode-plugin
 Many-to-many relationships for articles and categories
 * models: https://github.com/yallenh/TheStream/tree/relation/TheStream/Models
 * relations: https://github.com/yallenh/TheStream/commit/76afdac9a01f52153ec931e29c58f1cd7cb1c301
+You can also find more examples here: https://realm.io/docs/objc/latest/#examples
 
 
 3. Use Realm Browser to See Saved Records
