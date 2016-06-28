@@ -1,5 +1,3 @@
-Inverse Relationship
-
 1. Use Xcode Plugin to Create Models
 ---
 https://realm.io/docs/objc/latest/#xcode-plugin
